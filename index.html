@@ -33,7 +33,218 @@
 <link rel="preload" href="/assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="/assets/img/monowar-hossain-400.webp" imagesrcset="/assets/img/monowar-hossain-400.webp 320w, /assets/img/monowar-hossain.webp 800w" imagesizes="(max-width: 860px) 132px, 300px" fetchpriority="high">
-<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f4f8f5;
+  --panel:#fff;
+  --line:#d8e6dc;
+  --ink:#10231d;
+  --muted:#50665a;
+  --brand:#087a5b;
+  --brand-dark:#065c44;
+  --soft:#e9f5ef;
+  --accent:#f2b705;
+  --shadow:0 5px 18px rgba(8,75,54,.07);
+  --shadow-hover:0 16px 34px rgba(8,75,54,.13);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img{max-width:100%}
+a{color:var(--brand);text-decoration:none;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{
+  outline:3px solid var(--accent);outline-offset:4px;border-radius:4px
+}
+.wrap{width:min(100% - 48px,1160px);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:10px}
+.skip:focus{left:12px;background:#fff;padding:9px 14px;z-index:20;border:2px solid var(--brand);border-radius:8px}
+.site-header{
+  background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);
+}
+.site-header .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:18px;min-height:72px;padding-block:10px;
+}
+.brand{display:flex;align-items:center;gap:11px;font-weight:750;color:var(--ink);white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand-mark{
+  display:inline-grid;place-items:center;background:var(--brand);color:#fff;
+  border-radius:10px;padding:7px 9px;font-size:14px;min-width:38px;
+}
+.site-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,2vw,22px);flex-wrap:wrap}
+.site-nav a{color:var(--muted);font-size:14px;font-weight:550;white-space:nowrap}
+.site-nav a:hover,.site-nav a[aria-current]{color:var(--brand-dark)}
+.site-nav a[aria-current]{font-weight:750}
+.hero{
+  display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,1fr);
+  align-items:center;gap:clamp(28px,5vw,56px);
+  padding:clamp(48px,7vw,76px) 0 60px;position:relative;
+}
+.hero:before{
+  content:"";position:absolute;inset:0 -40vw;
+  background:radial-gradient(ellipse at 82% 28%,#cdeede 0%,transparent 49%),
+    linear-gradient(120deg,#fff 8%,var(--soft) 100%);
+  z-index:-1;border-bottom:1px solid var(--line);
+}
+h1{font-size:clamp(40px,6vw,70px);letter-spacing:-.045em;line-height:1.08;margin:0 0 14px}
+.role{color:var(--brand-dark);font-weight:650;margin:0;line-height:1.5}
+.rule{border:0;border-top:3px solid var(--accent);width:68px;margin:20px 0}
+.lead{color:var(--muted);font-size:clamp(16px,1.6vw,18px);max-width:650px;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  min-height:46px;padding:11px 19px;border-radius:12px;font-weight:700;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);
+  box-shadow:0 3px 8px rgba(8,122,91,.12);
+  transition:background .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.btn:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 7px 16px rgba(8,122,91,.18)}
+.btn-outline{background:#fff;color:var(--brand-dark);box-shadow:none}
+.btn-outline:hover{background:var(--soft);color:var(--brand-dark)}
+.hero picture{justify-self:center;position:relative;width:min(100%,300px);isolation:isolate}
+.hero picture:before{
+  content:"";position:absolute;inset:-15px;border:1px solid #a9d8c2;
+  border-radius:34px;transform:rotate(-6deg);z-index:-1;
+}
+.hero-photo{
+  width:100%;height:auto;display:block;aspect-ratio:1;object-fit:cover;
+  border-radius:24px;border:7px solid #fff;
+  box-shadow:0 18px 44px rgba(8,122,91,.18);position:relative;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.hero-photo:hover{transform:translateY(-3px) rotate(1deg);box-shadow:0 23px 48px rgba(8,122,91,.22)}
+.center-head{text-align:center;max-width:760px;margin:clamp(52px,7vw,68px) auto 28px}
+.eyebrow{color:var(--brand);font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+h2{font-size:clamp(26px,3.5vw,37px);letter-spacing:-.035em;line-height:1.22;margin:9px 0 11px}
+.center-head p{color:var(--muted);margin:0}
+.cards{
+  list-style:none;padding:0;margin:0;display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch;
+}
+.card{
+  min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:17px;
+  padding:23px;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(8,122,91,.42);box-shadow:var(--shadow-hover)}
+.ico{
+  flex:0 0 46px;width:46px;height:46px;display:grid;place-items:center;
+  background:var(--soft);border:1px solid #cdeede;border-radius:13px;
+  color:var(--brand);box-shadow:3px 4px 0 #cdeede;
+  transition:transform .22s ease;
+}
+.ico svg{width:24px;height:24px}
+.card:hover .ico{transform:rotate(-4deg) scale(1.06)}
+.card h3{font-size:19px;line-height:1.35;margin:16px 0 8px;overflow-wrap:anywhere}
+.card p{color:var(--muted);font-size:15px;line-height:1.7;margin:0}
+.card-links{
+  margin-top:auto!important;padding-top:17px!important;
+  display:flex;flex-wrap:wrap;gap:8px 15px;font-size:14px;font-weight:700;
+}
+.card-links a{display:inline-block}
+.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
+.tags li{
+  background:#fff;border:1px solid var(--line);border-radius:9px;
+  padding:8px 13px;color:var(--brand-dark);font-size:14px;font-weight:650;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.tags li:hover{transform:translateY(-2px);border-color:#a9d8c2;box-shadow:0 5px 12px rgba(8,122,91,.11)}
+.posts{
+  list-style:none;padding:0;margin:0;display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch;
+}
+.posts li{
+  min-width:0;background:#fff;border:1px solid var(--line);border-radius:17px;
+  padding:22px;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.posts li:hover{transform:translateY(-4px);border-color:rgba(8,122,91,.42);box-shadow:var(--shadow-hover)}
+.posts h2{font-size:18px;line-height:1.42;margin:0 0 10px;overflow-wrap:anywhere}
+.posts h2 a{color:var(--ink)}
+.posts h2 a:hover{color:var(--brand-dark)}
+.muted{color:var(--muted);font-size:15px;margin:0}
+.linklist{
+  list-style:none;padding:0;margin:0 auto 68px;background:#fff;
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;
+}
+.linklist li{display:flex;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.linklist li:last-child{border-bottom:none}
+.linklist .label{font-weight:750;min-width:130px}
+.site-footer{background:#fff;border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:14px}
+.site-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.site-footer nav{display:flex;gap:16px;flex-wrap:wrap}
+.site-footer a{color:var(--muted)}
+@media(max-width:960px){
+  .site-header .wrap{gap:12px}
+  .site-nav{gap:10px 15px}
+  .cards,.posts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{gap:30px}
+}
+@media(max-width:640px){
+  html{scroll-padding-top:130px}
+  .wrap{width:min(100% - 32px,1160px)}
+  .site-header .wrap{min-height:auto;align-items:flex-start;flex-direction:column;gap:9px;padding-block:11px}
+  .brand{font-size:15px}
+  .site-nav{width:100%;justify-content:flex-start;gap:5px 17px}
+  .site-nav a{font-size:13px}
+  .hero{grid-template-columns:1fr;gap:22px;padding:36px 0 39px}
+  .hero picture{width:174px;order:-1}
+  .hero picture:before{inset:-10px;border-radius:25px}
+  .hero-photo{border-width:6px;border-radius:19px}
+  h1{font-size:clamp(36px,10vw,49px);margin-bottom:10px}
+  .role{font-size:14px}
+  .rule{margin:15px 0}
+  .lead{font-size:15.5px;line-height:1.7}
+  .actions{margin-top:20px;gap:9px}
+  .actions .btn{flex:1 1 145px;padding:10px 12px;font-size:14px}
+  .center-head{margin:46px auto 22px}
+  h2{font-size:27px}
+  .cards,.posts{grid-template-columns:1fr;gap:13px}
+  .card{padding:19px;border-radius:15px}
+  .card h3{font-size:18px;margin-top:14px}
+  .card p{font-size:14.5px}
+  .card-links{padding-top:13px!important;gap:9px 15px;font-size:13.5px}
+  .tags{gap:8px}
+  .tags li{padding:7px 11px;font-size:13px}
+  .posts li{padding:19px;border-radius:15px}
+  .posts h2{font-size:17px}
+  .linklist{margin-bottom:48px}
+  .linklist li{padding:12px 15px;gap:5px 12px}
+  .linklist .label{min-width:100px}
+  .site-footer .wrap{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:380px){
+  .wrap{width:min(100% - 26px,1160px)}
+  .site-nav{gap:5px 13px}
+  .site-nav a{font-size:12.5px}
+  .card,.posts li{padding:17px}
+  .actions .btn{flex-basis:100%}
+}
+@media(hover:none){
+  .card:hover,.posts li:hover,.tags li:hover{transform:none;box-shadow:var(--shadow)}
+  .hero-photo:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:58px 0 62px;align-items:stretch}
+.feature-card{background:#fff;border:1px solid #d8e6dc;border-radius:18px;padding:30px;box-shadow:0 5px 18px rgba(8,75,54,.07);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.feature-card:hover{transform:translateY(-5px);border-color:rgba(8,122,91,.42);box-shadow:0 16px 34px rgba(8,75,54,.13)}
+.feature-card h2{font-size:clamp(23px,2.5vw,29px);line-height:1.3;margin:12px 0}
+.feature-card>p{color:#50665a;font-size:15.5px;line-height:1.75;margin:0}
+.feature-card .feature-action{margin-top:auto;padding-top:24px}
+@media(max-width:640px){.feature-grid{grid-template-columns:1fr;gap:15px;margin:42px 0 48px}.feature-card{padding:23px}}
+@media(hover:none){.feature-card:hover{transform:none}}
+</style>
 
 <script type="application/ld+json">
 {
@@ -289,17 +500,18 @@
   </ul>
   <p style="text-align:center; margin-top:34px"><a href="/blog/">Read all guides →</a></p>
 
-  <div class="center-head">
-    <span class="eyebrow">Demos</span>
-    <h2>See the demos before you import</h2>
-    <p>Every ready-made demo my plugins ship with is catalogued in one place — a screenshot and a description of each, so you know what you are importing before you import it.</p>
-    <p style="margin-top:26px"><a class="btn btn-outline" href="https://devmonowar.github.io/wp-plugin-demo-library/">Open the demo library</a></p>
-  </div>
-
-  <div class="center-head">
-    <span class="eyebrow">Themes</span>
-    <h2>Now building themes too</h2>
-    <p>Alo Blog — a free, lightweight writing theme. Single column, sidebar, no builder, no slider, no upsells. Read the <a href="/blog/alo-blog-wordpress-blog-theme/">launch post</a>, see <a href="/alo-blog/">the theme</a>, or browse <a href="/themes/">all themes</a>.</p>
+  <div class="feature-grid">
+    <section class="feature-card">
+      <span class="eyebrow">Demos</span>
+      <h2>See the demos before you import</h2>
+      <p>Every ready-made demo my plugins ship with is catalogued in one place — a screenshot and a description of each, so you know what you are importing before you import it.</p>
+      <p class="feature-action"><a class="btn btn-outline" href="https://devmonowar.github.io/wp-plugin-demo-library/">Open the demo library</a></p>
+    </section>
+    <section class="feature-card">
+      <span class="eyebrow">Themes</span>
+      <h2>Now building themes too</h2>
+      <p>Alo Blog — a free, lightweight writing theme. Single column, sidebar, no builder, no slider, no upsells. Read the <a href="/blog/alo-blog-wordpress-blog-theme/">launch post</a>, see <a href="/alo-blog/">the theme</a>, or browse <a href="/themes/">all themes</a>.</p>
+    </section>
   </div>
 
   <div class="center-head">
