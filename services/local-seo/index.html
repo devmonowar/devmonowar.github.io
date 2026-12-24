@@ -215,10 +215,10 @@
     .plain-list li+li{margin-top:6px}
     .faq{display:grid;gap:12px;max-width:860px;margin-inline:auto}
     details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:0 20px}
-    summary{cursor:pointer;font-weight:700;padding:17px 28px 17px 0;position:relative;list-style:none}
+    .faq summary{cursor:pointer;font-weight:700;padding:16px 40px 16px 20px;position:relative;list-style:none;display:flex;align-items:center;min-height:56px}
     summary::-webkit-details-marker{display:none}
-    summary::after{content:"+";position:absolute;right:2px;top:12px;font-size:1.55rem;color:var(--brand);line-height:1}
-    details[open] summary::after{content:"−"}
+    .faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.55rem;color:var(--brand);line-height:1}
+    .faq details[open] summary::after{content:"−"}
     details p{color:var(--muted);margin:0 0 18px}
     .contact{
       background:var(--ink);color:#f7f9fc;border-radius:32px;padding:36px;
@@ -326,7 +326,7 @@
     .pkg-details summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;padding:13px 18px 13px 15px;color:var(--brand-dark);font-size:14px;font-weight:700;text-align:left}
     .pkg-details summary::-webkit-details-marker{display:none}
     .pkg-details summary::after{content:"+";font-size:19px;font-weight:500;line-height:1;margin-left:12px;flex-shrink:0}
-    .pkg-details[open] summary::after{content:"−"}
+    .pkg-.faq details[open] summary::after{content:"−"}
     .pkg-details-body{padding:10px 15px 14px;border-top:1px solid var(--line)}
     .pkg-details-body ul{padding:0;margin:0;list-style:none}
     .pkg-details-body li{position:relative;padding-left:18px;margin-bottom:8px;font-size:13px;line-height:1.65;color:var(--muted)}
