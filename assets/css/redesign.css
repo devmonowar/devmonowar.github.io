@@ -1892,3 +1892,37 @@ header nav a:hover, nav a:hover{ background:#e6f4ec !important; color:#087a5b !i
 body.page-home .hero{ border-bottom:1px solid #e3efe8 !important; }
 body.page-home .hero::after{ opacity:.35 !important; }
 section{ border-color:#e3efe8 !important; }
+
+/* ===== Header/logo/menu unify v2 ===== */
+.site-header .wrap, header .wrap{
+  max-width:1120px !important; margin:0 auto !important;
+  display:flex !important; align-items:center !important;
+  justify-content:space-between !important; gap:24px !important;
+  padding:14px 20px !important;
+}
+.brand{ display:flex !important; align-items:center !important; gap:10px !important;
+  font-size:17px !important; font-weight:700 !important; text-decoration:none !important; }
+.brand-mark{
+  width:38px !important; height:38px !important; min-width:38px !important;
+  display:inline-flex !important; align-items:center !important; justify-content:center !important;
+  border-radius:10px !important; background:#087a5b !important; color:#fff !important;
+  font-size:15px !important; font-weight:800 !important;
+}
+.site-nav{ display:flex !important; gap:6px !important; align-items:center !important; flex-wrap:wrap; }
+.site-nav a{
+  font-size:15px !important; font-weight:600 !important; color:#14532d !important;
+  padding:8px 12px !important; border-radius:8px !important;
+  border:none !important; box-shadow:none !important; background:transparent !important;
+  text-decoration:none !important;
+}
+.site-nav a:hover, .site-nav a[aria-current="page"]{
+  background:#e6f4ec !important; color:#087a5b !important;
+}
+/* Themes cards: buttons aligned at bottom */
+body.page-themes .theme-grid{ display:grid !important; grid-template-columns:1fr 1fr; gap:18px; align-items:stretch; }
+@media(max-width:760px){ body.page-themes .theme-grid{ grid-template-columns:1fr; } }
+body.page-themes .panel{ display:flex !important; flex-direction:column !important; height:100%; }
+body.page-themes .card-links{ margin-top:auto !important; padding-top:16px; }
+/* Hero divider removed */
+body.page-home .hero{ border-bottom:none !important; }
+body.page-home .hero::before, body.page-home .hero::after{ border:none !important; }
