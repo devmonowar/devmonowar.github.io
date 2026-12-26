@@ -2029,3 +2029,7 @@ h2+p{margin-top:0}
   max-width:1120px !important; margin-left:auto !important; margin-right:auto !important;
   padding-left:20px !important; padding-right:20px !important; box-sizing:border-box !important;
 }
+
+/* ===== Menu gap fixed, all pages ===== */
+.site-nav{gap:6px !important}
+.site-nav a{padding:8px 12px !important;margin:0 !important}
