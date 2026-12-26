@@ -2033,3 +2033,9 @@ h2+p{margin-top:0}
 /* ===== Menu gap fixed, all pages ===== */
 .site-nav{gap:14px !important}
 .site-nav a{padding:8px 12px !important;margin:0 !important}
+
+/* ===== Title gradient underline, all pages ===== */
+main h1::after{
+  content:""; display:block; width:72px; height:4px; margin-top:14px;
+  border-radius:999px; background:linear-gradient(90deg,#087a5b,#f2b705);
+}
