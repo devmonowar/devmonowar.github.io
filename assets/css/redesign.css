@@ -1926,3 +1926,15 @@ body.page-themes .card-links{ margin-top:auto !important; padding-top:16px; }
 /* Hero divider removed */
 body.page-home .hero{ border-bottom:none !important; }
 body.page-home .hero::before, body.page-home .hero::after{ border:none !important; }
+
+/* ===== Font + logo unify, hero gradient blend ===== */
+body, .brand, .site-nav a, h1, h2, h3{
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+.brand{ font-size:17px !important; letter-spacing:0 !important; }
+body.page-home{
+  background: linear-gradient(180deg,#eaf6f0 0%,#f4faf7 420px,#f7fbf9 100%) !important;
+}
+body.page-home .hero, body.page-home section{
+  background: transparent !important; border:none !important; box-shadow:none !important;
+}
