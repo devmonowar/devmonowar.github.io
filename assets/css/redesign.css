@@ -1858,3 +1858,16 @@ a:hover { color: var(--post-green-dark); }
 }
 
 }
+
+/* Claude final verification fixes */
+html { scroll-padding-top: 96px; }
+@media (max-width:640px) { html { scroll-padding-top: 170px; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
+body.page-contact main a { overflow-wrap: anywhere; }
+
+/* Plugins grid alignment */
+@media(min-width:700px){
+  body.page-plugins .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;columns:auto}
+  body.page-plugins .cards>li{display:flex;flex-direction:column;margin:0}
+  body.page-plugins .card-links{margin-top:auto;padding-top:14px}
+}
