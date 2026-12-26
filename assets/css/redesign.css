@@ -1194,3 +1194,7 @@ h1 {
 }
 
 }
+
+/* Claude verification fixes */
+html { overflow-x: clip; scroll-behavior: smooth; }
+body.page-home .hero::before { inset: 0 calc(50% - 50vw); }
