@@ -11,19 +11,19 @@ source on GitHub and support handled in the WordPress.org forums.
 
 ## Pages
 
-- [Home](https://devmonowar.github.io/): who Monowar Hossain is and what he builds.
-- [About](https://devmonowar.github.io/about/): how he started with WordPress, the plugins he maintains, and how he works.
-- [Plugins](https://devmonowar.github.io/plugins/): every free WordPress plugin he maintains, with what each one does.
-- [General Slider](https://devmonowar.github.io/general-slider/): a free WordPress slider without jQuery — what it does, screenshots, and FAQ.
-- [Janitorix Media Audit](https://devmonowar.github.io/janitorix-media-audit/): a free unused-image cleaner that proves each file is unused before suggesting Trash.
-- [Advanced Testimonial](https://devmonowar.github.io/advanced-testimonial/): a free testimonial plugin with layouts, a front-end review form, and Schema.org markup.
-- [Free Widgets For Elementor](https://devmonowar.github.io/free-widgets-for-elementor/): the widgets the free Elementor core leaves out — free forever, no Pro.
-- [CrawlWatch – AI Bot Insights](https://devmonowar.github.io/crawlwatch-ai-bot-insights/): AI crawler traffic, referrals, readiness score, llms.txt and per-bot robots.txt rules.
-- [ScheduleLens – Cron Viewer & Manager](https://devmonowar.github.io/schedulelens-cron-viewer/): every scheduled job in plain words — run, pause, delete, custom jobs, wp-cron health check.
-- [Themes](https://devmonowar.github.io/themes/): every free WordPress theme he maintains, with what each one does.
-- [Alo Blog](https://devmonowar.github.io/alo-blog/): a free lightweight writing theme — single-column reading list, sidebar, threaded comments, RTL-friendly.
-- [Blog](https://devmonowar.github.io/blog/): guides and case studies on WordPress plugin development.
-- [Contact](https://devmonowar.github.io/contact/): email, plugin support forums, GitHub issues and profile links.
+- [Home](https://devmonowar.com/): who Monowar Hossain is and what he builds.
+- [About](https://devmonowar.com/about/): how he started with WordPress, the plugins he maintains, and how he works.
+- [Plugins](https://devmonowar.com/plugins/): every free WordPress plugin he maintains, with what each one does.
+- [General Slider](https://devmonowar.com/general-slider/): a free WordPress slider without jQuery — what it does, screenshots, and FAQ.
+- [Janitorix Media Audit](https://devmonowar.com/janitorix-media-audit/): a free unused-image cleaner that proves each file is unused before suggesting Trash.
+- [Advanced Testimonial](https://devmonowar.com/advanced-testimonial/): a free testimonial plugin with layouts, a front-end review form, and Schema.org markup.
+- [Free Widgets For Elementor](https://devmonowar.com/free-widgets-for-elementor/): the widgets the free Elementor core leaves out — free forever, no Pro.
+- [CrawlWatch – AI Bot Insights](https://devmonowar.com/crawlwatch-ai-bot-insights/): AI crawler traffic, referrals, readiness score, llms.txt and per-bot robots.txt rules.
+- [ScheduleLens – Cron Viewer & Manager](https://devmonowar.com/schedulelens-cron-viewer/): every scheduled job in plain words — run, pause, delete, custom jobs, wp-cron health check.
+- [Themes](https://devmonowar.com/themes/): every free WordPress theme he maintains, with what each one does.
+- [Alo Blog](https://devmonowar.com/alo-blog/): a free lightweight writing theme — single-column reading list, sidebar, threaded comments, RTL-friendly.
+- [Blog](https://devmonowar.com/blog/): guides and case studies on WordPress plugin development.
+- [Contact](https://devmonowar.com/contact/): email, plugin support forums, GitHub issues and profile links.
 
 ## Plugins
 
@@ -40,20 +40,20 @@ source on GitHub and support handled in the WordPress.org forums.
 
 ## Writing
 
-- [How to find unused images in WordPress](https://devmonowar.github.io/blog/how-to-find-unused-images-in-wordpress/): why "unattached" is not the same as unused, where a reference hides, and how to delete safely.
-- [What the WordPress.org plugin review actually flagged in my plugin](https://devmonowar.github.io/blog/wordpress-plugin-review-what-they-flagged/): two review rounds over three and a half weeks — the name, a script tag, a three-letter prefix, then sanitizing, escaping and unsafe SQL.
-- [Why WordPress sliders are slow](https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/): the weight is rarely the images — it is jQuery you never chose and assets loading on pages with no slider.
-- [How to build a fast, accessible slider in WordPress](https://devmonowar.github.io/blog/general-slider-fast-accessible-wordpress-slider/): setting up a slider that loads no jQuery and locks nothing behind a Pro upgrade.
-- [How to add customer testimonials in WordPress](https://devmonowar.github.io/blog/advanced-testimonial-wordpress-testimonials-guide/): layouts, card styles, a front-end submission form and review markup, without a page-builder addon pack.
-- [How to install Free Widgets For Elementor](https://devmonowar.github.io/blog/free-widgets-for-elementor-guide/): what each widget does and why a giant addon pack is not needed to get them.
-- [How I built a shared demo library for my WordPress plugins](https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/): bundling demos inside a plugin forces a release per demo — the static library built instead.
-- [Write llms.txt by hand in an hour](https://devmonowar.github.io/blog/llms-txt-wordpress/): what llms.txt is, the exact format that works, a copyable example, and the mistakes that make one useless.
-- [AI bot traffic in WordPress](https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/): how to see it, measure it, and decide what to do about it.
-- [Alo Blog, my first WordPress theme](https://devmonowar.github.io/blog/alo-blog-wordpress-blog-theme/): why a theme after six plugins, what the theme review checks, and what is inside.
+- [How to find unused images in WordPress](https://devmonowar.com/blog/how-to-find-unused-images-in-wordpress/): why "unattached" is not the same as unused, where a reference hides, and how to delete safely.
+- [What the WordPress.org plugin review actually flagged in my plugin](https://devmonowar.com/blog/wordpress-plugin-review-what-they-flagged/): two review rounds over three and a half weeks — the name, a script tag, a three-letter prefix, then sanitizing, escaping and unsafe SQL.
+- [Why WordPress sliders are slow](https://devmonowar.com/blog/why-wordpress-sliders-are-slow/): the weight is rarely the images — it is jQuery you never chose and assets loading on pages with no slider.
+- [How to build a fast, accessible slider in WordPress](https://devmonowar.com/blog/general-slider-fast-accessible-wordpress-slider/): setting up a slider that loads no jQuery and locks nothing behind a Pro upgrade.
+- [How to add customer testimonials in WordPress](https://devmonowar.com/blog/advanced-testimonial-wordpress-testimonials-guide/): layouts, card styles, a front-end submission form and review markup, without a page-builder addon pack.
+- [How to install Free Widgets For Elementor](https://devmonowar.com/blog/free-widgets-for-elementor-guide/): what each widget does and why a giant addon pack is not needed to get them.
+- [How I built a shared demo library for my WordPress plugins](https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/): bundling demos inside a plugin forces a release per demo — the static library built instead.
+- [Write llms.txt by hand in an hour](https://devmonowar.com/blog/llms-txt-wordpress/): what llms.txt is, the exact format that works, a copyable example, and the mistakes that make one useless.
+- [AI bot traffic in WordPress](https://devmonowar.com/blog/ai-bot-traffic-wordpress/): how to see it, measure it, and decide what to do about it.
+- [Alo Blog, my first WordPress theme](https://devmonowar.com/blog/alo-blog-wordpress-blog-theme/): why a theme after six plugins, what the theme review checks, and what is inside.
 
 ## Optional
 
-- [RSS feed](https://devmonowar.github.io/feed.xml): every blog post, newest first.
-- [Full content](https://devmonowar.github.io/llms-full.txt): everything on this site in one file, for assistants that need more than these summaries.
-- [Sitemap](https://devmonowar.github.io/sitemap.xml): all indexable pages.
+- [RSS feed](https://devmonowar.com/feed.xml): every blog post, newest first.
+- [Full content](https://devmonowar.com/llms-full.txt): everything on this site in one file, for assistants that need more than these summaries.
+- [Sitemap](https://devmonowar.com/sitemap.xml): all indexable pages.
 - [GitHub](https://github.com/devmonowar): source for every plugin listed above.

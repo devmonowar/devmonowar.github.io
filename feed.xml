@@ -3,23 +3,23 @@
 <channel>
 
   <title>Monowar Hossain — WordPress Guides</title>
-  <link>https://devmonowar.github.io/blog/</link>
+  <link>https://devmonowar.com/blog/</link>
   <description>Guides and case studies on WordPress plugin development by Monowar Hossain — sliders, testimonials, Elementor widgets and media cleanup.</description>
   <language>en</language>
   <copyright>Copyright 2026 Monowar Hossain</copyright>
   <lastBuildDate>Wed, 30 Sep 2026 00:00:00 +0000</lastBuildDate>
-  <atom:link href="https://devmonowar.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+  <atom:link href="https://devmonowar.com/feed.xml" rel="self" type="application/rss+xml"/>
 
   <image>
-    <url>https://devmonowar.github.io/assets/img/og-image.jpg</url>
+    <url>https://devmonowar.com/assets/img/og-image.jpg</url>
     <title>Monowar Hossain — WordPress Guides</title>
-    <link>https://devmonowar.github.io/blog/</link>
+    <link>https://devmonowar.com/blog/</link>
   </image>
 
   <item>
     <title>Alo Blog, my first WordPress theme</title>
-    <link>https://devmonowar.github.io/blog/alo-blog-wordpress-blog-theme/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/alo-blog-wordpress-blog-theme/</guid>
+    <link>https://devmonowar.com/blog/alo-blog-wordpress-blog-theme/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/alo-blog-wordpress-blog-theme/</guid>
     <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
     <category>Case study</category>
     <description>Six plugins in, I built the thing plugins sit on top of: Alo Blog, a free lightweight writing theme. Why a theme, what the theme review checks, and what is inside.</description>
@@ -27,8 +27,8 @@
 
   <item>
     <title>How to fix missed schedule in WordPress</title>
-    <link>https://devmonowar.github.io/blog/fix-missed-schedule-wordpress/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/fix-missed-schedule-wordpress/</guid>
+    <link>https://devmonowar.com/blog/fix-missed-schedule-wordpress/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/fix-missed-schedule-wordpress/</guid>
     <pubDate>Tue, 23 Sep 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>A post stuck on Missed schedule is a cron problem, not a post problem. The four usual causes in order, and the two-minute check that decides the fix.</description>
@@ -36,8 +36,8 @@
 
   <item>
     <title>llms.txt for WordPress — write one by hand in an hour</title>
-    <link>https://devmonowar.github.io/blog/llms-txt-wordpress/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/llms-txt-wordpress/</guid>
+    <link>https://devmonowar.com/blog/llms-txt-wordpress/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/llms-txt-wordpress/</guid>
     <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>A small Markdown file that tells AI assistants what your site means, so they quote you instead of improvising. Format, a full example, and where it goes on WordPress.</description>
@@ -45,8 +45,8 @@
 
   <item>
     <title>AI bot traffic in WordPress — see it, measure it, decide what to do</title>
-    <link>https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/</guid>
+    <link>https://devmonowar.com/blog/ai-bot-traffic-wordpress/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/ai-bot-traffic-wordpress/</guid>
     <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>AI crawlers are reading your WordPress site right now and WordPress shows you nothing about it. How to see them in your logs, read a log line, use robots.txt honestly, and write an llms.txt.</description>
@@ -54,8 +54,8 @@
 
   <item>
     <title>How to find unused images in WordPress — and delete them safely</title>
-    <link>https://devmonowar.github.io/blog/how-to-find-unused-images-in-wordpress/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/how-to-find-unused-images-in-wordpress/</guid>
+    <link>https://devmonowar.com/blog/how-to-find-unused-images-in-wordpress/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/how-to-find-unused-images-in-wordpress/</guid>
     <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>WordPress never tells you where an image is used, and "unattached" is not the same as unused. Where a reference hides, how to search every one of those places, and how to delete without breaking a page.</description>
@@ -63,8 +63,8 @@
 
   <item>
     <title>What the WordPress.org plugin review actually flagged in my plugin</title>
-    <link>https://devmonowar.github.io/blog/wordpress-plugin-review-what-they-flagged/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/wordpress-plugin-review-what-they-flagged/</guid>
+    <link>https://devmonowar.com/blog/wordpress-plugin-review-what-they-flagged/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/wordpress-plugin-review-what-they-flagged/</guid>
     <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
     <category>Case study</category>
     <description>Two rounds, three and a half weeks: the name, one script tag, a three-letter prefix, then sanitizing, escaping and unsafe SQL. The code before and after each fix, and the mistake I made twice.</description>
@@ -72,8 +72,8 @@
 
   <item>
     <title>Why WordPress sliders are slow — and how to check yours</title>
-    <link>https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/</guid>
+    <link>https://devmonowar.com/blog/why-wordpress-sliders-are-slow/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/why-wordpress-sliders-are-slow/</guid>
     <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Most of the weight is not the images. It is jQuery you never chose, assets loading on pages with no slider, and a layout that jumps. How to measure your own in five minutes.</description>
@@ -81,8 +81,8 @@
 
   <item>
     <title>How to build a fast, accessible slider in WordPress with General Slider</title>
-    <link>https://devmonowar.github.io/blog/general-slider-fast-accessible-wordpress-slider/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/general-slider-fast-accessible-wordpress-slider/</guid>
+    <link>https://devmonowar.com/blog/general-slider-fast-accessible-wordpress-slider/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/general-slider-fast-accessible-wordpress-slider/</guid>
     <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Most slider plugins load jQuery and half a megabyte of unused CSS on every page, or lock the good presets behind a Pro upgrade. Here is how to set up one that does neither.</description>
@@ -90,8 +90,8 @@
 
   <item>
     <title>How to add customer testimonials in WordPress: a complete guide to Advanced Testimonial</title>
-    <link>https://devmonowar.github.io/blog/advanced-testimonial-wordpress-testimonials-guide/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/advanced-testimonial-wordpress-testimonials-guide/</guid>
+    <link>https://devmonowar.com/blog/advanced-testimonial-wordpress-testimonials-guide/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/advanced-testimonial-wordpress-testimonials-guide/</guid>
     <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Layouts, card styles, a front-end submission form, and Schema.org markup so Google can show star ratings next to your result — without a page-builder addon pack.</description>
@@ -99,8 +99,8 @@
 
   <item>
     <title>How to install Free Widgets For Elementor: the widgets Elementor's free core does not include</title>
-    <link>https://devmonowar.github.io/blog/free-widgets-for-elementor-guide/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/free-widgets-for-elementor-guide/</guid>
+    <link>https://devmonowar.com/blog/free-widgets-for-elementor-guide/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/free-widgets-for-elementor-guide/</guid>
     <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
     <category>Guide</category>
     <description>Pricing table, flip box, countdown timer, team cards. What each widget does, how to install it, and why you do not need a giant addon pack to get them.</description>
@@ -108,8 +108,8 @@
 
   <item>
     <title>How I built a shared demo library for my WordPress plugins</title>
-    <link>https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/</link>
-    <guid isPermaLink="true">https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/</guid>
+    <link>https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/</link>
+    <guid isPermaLink="true">https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/</guid>
     <pubDate>Tue, 11 Aug 2026 00:00:00 +0000</pubDate>
     <category>Case study</category>
     <description>Bundling demo content inside a plugin means a new release for every new demo. Here is the shared static library I built instead, and what I would do differently.</description>
