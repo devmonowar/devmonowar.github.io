@@ -2050,3 +2050,12 @@ body.page-services .service-box:hover{transform:translateY(-4px);
   box-shadow:0 12px 28px rgba(8,122,91,.14);border-color:#087a5b}
 body.page-services .service-box h2{margin:0 0 10px;color:#087a5b}
 body.page-services .service-box span{color:#087a5b;font-weight:700}
+
+/* ===== Footer final unify ===== */
+.site-footer{background:#fff !important;border-top:1px solid #e3efe8 !important;
+  padding:18px 0 !important;color:#5b6b62 !important;font-size:14px !important;margin:0 !important}
+.site-footer .wrap{max-width:1120px !important;margin:0 auto !important;padding:0 20px !important;
+  display:flex !important;justify-content:space-between !important;align-items:center !important;
+  gap:16px !important;flex-wrap:wrap !important;box-sizing:border-box !important}
+.site-footer nav{display:flex !important;gap:5px 13px !important;flex-wrap:wrap !important}
+.site-footer nav a{color:#53685f !important;text-decoration:none !important;font-weight:500 !important}
