@@ -2059,3 +2059,9 @@ body.page-services .service-box span{color:#087a5b;font-weight:700}
   gap:16px !important;flex-wrap:wrap !important;box-sizing:border-box !important}
 .site-footer nav{display:flex !important;gap:5px 13px !important;flex-wrap:wrap !important}
 .site-footer nav a{color:#53685f !important;text-decoration:none !important;font-weight:500 !important}
+body.page-about main h1::after{display:none}
+
+/* ===== Single title rule ===== */
+main h1::after{display:none !important}
+.rule{border:0 !important;width:72px !important;height:4px !important;border-radius:999px !important;
+  background:linear-gradient(90deg,#087a5b,#f2b705) !important;margin:14px 0 22px !important}
