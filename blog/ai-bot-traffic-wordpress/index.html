@@ -9,24 +9,24 @@
 
 <title>AI Bot Traffic in WordPress — Measure and Decide</title>
 <meta name="description" content="AI crawlers read your WordPress site and it shows nothing. See bot traffic in your logs, what each visit means, and when to block or welcome them.">
-<link rel="canonical" href="https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/">
+<link rel="canonical" href="https://devmonowar.com/blog/ai-bot-traffic-wordpress/">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Monowar Hossain">
 <meta property="og:title" content="AI Bot Traffic in WordPress — Measure and Decide">
 <meta property="og:description" content="Your content is training data and referral traffic at the same time. How to see which AI bots visit your WordPress site, read a log line, use robots.txt honestly, and write an llms.txt.">
-<meta property="og:url" content="https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/">
+<meta property="og:url" content="https://devmonowar.com/blog/ai-bot-traffic-wordpress/">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2026-09-16">
 <meta property="article:author" content="Monowar Hossain">
-<meta property="og:image" content="https://devmonowar.github.io/assets/img/blog/crawlwatch/og-ai-bot-traffic-wordpress.jpg">
+<meta property="og:image" content="https://devmonowar.com/assets/img/blog/crawlwatch/og-ai-bot-traffic-wordpress.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="AI Bot Traffic in WordPress - Monowar Hossain">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Bot Traffic in WordPress — Measure and Decide">
 <meta name="twitter:description" content="Your content is training data and referral traffic at the same time. How to see which AI bots visit your WordPress site, read a log line, use robots.txt honestly, and write an llms.txt.">
-<meta name="twitter:image" content="https://devmonowar.github.io/assets/img/blog/crawlwatch/og-ai-bot-traffic-wordpress.jpg">
+<meta name="twitter:image" content="https://devmonowar.com/assets/img/blog/crawlwatch/og-ai-bot-traffic-wordpress.jpg">
 
 <link rel="alternate" type="application/rss+xml" title="Monowar Hossain — WordPress Guides" href="/feed.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -39,23 +39,23 @@
   "@graph": [
         {
       "@type": "BlogPosting",
-      "@id": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/#post",
+      "@id": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/#post",
       "headline": "AI Bot Traffic in WordPress — Measure and Decide",
       "description": "How to see which AI crawlers visit a WordPress site, what a log line means, the honest limits of robots.txt, when blocking helps and when it costs you, and what llms.txt is for.",
       "datePublished": "2026-09-16",
       "dateModified": "2026-09-16",
       "inLanguage": "en",
-      "image": "https://devmonowar.github.io/assets/img/og-image.jpg",
-      "mainEntityOfPage": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/",
-      "isPartOf": { "@id": "https://devmonowar.github.io/blog/#blog" },
+      "image": "https://devmonowar.com/assets/img/og-image.jpg",
+      "mainEntityOfPage": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/",
+      "isPartOf": { "@id": "https://devmonowar.com/blog/#blog" },
       "author": {
-        "@id": "https://devmonowar.github.io/#person",
+        "@id": "https://devmonowar.com/#person",
         "@type": "Person",
         "name": "Monowar Hossain",
-        "url": "https://devmonowar.github.io/"
+        "url": "https://devmonowar.com/"
       },
       "publisher": {
-        "@id": "https://devmonowar.github.io/#person"
+        "@id": "https://devmonowar.com/#person"
       }
     },
     {
@@ -64,37 +64,37 @@
         {
           "@type": "Question",
           "name": "How do I know if AI bots are visiting my WordPress site?",
-"url": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/#how-do-i-know-if-ai-bots-are-visiting-my-wordpress-site",
+"url": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/#how-do-i-know-if-ai-bots-are-visiting-my-wordpress-site",
           "acceptedAnswer": { "@type": "Answer", "text": "Check your server access logs for crawler user-agents like GPTBot, CCBot, ClaudeBot or PerplexityBot. WordPress itself records nothing about them, so if you never look at the logs, the visits are invisible. A plugin that watches the logs can show you the same thing inside the admin." }
         },
         {
           "@type": "Question",
           "name": "Should I block GPTBot and other AI crawlers?",
-"url": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/#should-i-block-gptbot-and-other-ai-crawlers",
+"url": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/#should-i-block-gptbot-and-other-ai-crawlers",
           "acceptedAnswer": { "@type": "Answer", "text": "It depends what you want. Blocking keeps your content out of future training data, but it does not remove what is already trained on, and it can cost you citations and visitors from AI answers. Block when bandwidth or principle demands it, not by default." }
         },
         {
           "@type": "Question",
           "name": "Does robots.txt stop AI crawlers?",
-"url": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/#does-robotstxt-stop-ai-crawlers",
+"url": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/#does-robotstxt-stop-ai-crawlers",
           "acceptedAnswer": { "@type": "Answer", "text": "The well-behaved ones obey it: GPTBot, CCBot, Google-Extended and most named crawlers check robots.txt before fetching. But robots.txt is a request, not a lock. Crawlers that do not identify themselves never read it, and a few named ones have been accused of fetching anyway." }
         },
         {
           "@type": "Question",
           "name": "What is llms.txt and do I need one?",
-"url": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/#what-is-llmstxt-and-do-i-need-one",
+"url": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/#what-is-llmstxt-and-do-i-need-one",
           "acceptedAnswer": { "@type": "Answer", "text": "llms.txt is a proposed convention: a Markdown file at /llms.txt that summarises your site for large language models, so they quote you accurately instead of guessing from scraped pages. It costs one small file. Whether assistants will universally read it is still unsettled, but there is no downside to having one." }
         },
         {
           "@type": "Question",
           "name": "Do visitors arriving from ChatGPT show up in my analytics?",
-"url": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/#do-visitors-arriving-from-chatgpt-show-up-in-my-analytics",
+"url": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/#do-visitors-arriving-from-chatgpt-show-up-in-my-analytics",
           "acceptedAnswer": { "@type": "Answer", "text": "Usually yes, as referral traffic from chatgpt.com, perplexity.ai and similar domains. They look like ordinary referrals, so unless you segment them you will never know how many of your visitors an AI assistant sent you." }
         },
         {
           "@type": "Question",
           "name": "Will blocking AI bots hurt my Google rankings?",
-"url": "https://devmonowar.github.io/blog/ai-bot-traffic-wordpress/#will-blocking-ai-bots-hurt-my-google-rankings",
+"url": "https://devmonowar.com/blog/ai-bot-traffic-wordpress/#will-blocking-ai-bots-hurt-my-google-rankings",
           "acceptedAnswer": { "@type": "Answer", "text": "No. Googlebot and Google-Extended are separate crawlers with separate user-agents. Blocking GPTBot, CCBot or ClaudeBot in robots.txt touches none of Google's search crawling, and your rankings do not move." }
         }
       ]
@@ -102,8 +102,8 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://devmonowar.github.io/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://devmonowar.github.io/blog/" },
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://devmonowar.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://devmonowar.com/blog/" },
         { "@type": "ListItem", "position": 3, "name": "AI bot traffic in WordPress" }
       ]
     }

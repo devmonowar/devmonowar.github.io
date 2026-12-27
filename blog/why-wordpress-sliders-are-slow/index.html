@@ -9,24 +9,24 @@
 
 <title>Slow WordPress Slider? How to Check Yours</title>
 <meta name="description" content="Most slider weight is not the images. It is jQuery, assets on pages with no slider, and layout shift. How to measure your own in five minutes with DevTools.">
-<link rel="canonical" href="https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/">
+<link rel="canonical" href="https://devmonowar.com/blog/why-wordpress-sliders-are-slow/">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Monowar Hossain">
 <meta property="og:title" content="Slow WordPress Slider? How to Check Yours">
 <meta property="og:description" content="jQuery you never chose, assets on pages with no slider, and a layout that jumps. The four real causes, and how to measure your own in five minutes.">
-<meta property="og:url" content="https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/">
+<meta property="og:url" content="https://devmonowar.com/blog/why-wordpress-sliders-are-slow/">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2026-08-20">
 <meta property="article:author" content="Monowar Hossain">
-<meta property="og:image" content="https://devmonowar.github.io/assets/img/blog/sliders-slow/og-why-wordpress-sliders-are-slow.jpg">
+<meta property="og:image" content="https://devmonowar.com/assets/img/blog/sliders-slow/og-why-wordpress-sliders-are-slow.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Why WordPress Sliders Are Slow - Monowar Hossain">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Slow WordPress Slider? How to Check Yours">
 <meta name="twitter:description" content="jQuery you never chose, assets on pages with no slider, and a layout that jumps. The four real causes, and how to measure your own in five minutes.">
-<meta name="twitter:image" content="https://devmonowar.github.io/assets/img/blog/sliders-slow/og-why-wordpress-sliders-are-slow.jpg">
+<meta name="twitter:image" content="https://devmonowar.com/assets/img/blog/sliders-slow/og-why-wordpress-sliders-are-slow.jpg">
 
 <link rel="alternate" type="application/rss+xml" title="Monowar Hossain — WordPress Guides" href="/feed.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -39,23 +39,23 @@
   "@graph": [
         {
       "@type": "BlogPosting",
-      "@id": "https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/#post",
+      "@id": "https://devmonowar.com/blog/why-wordpress-sliders-are-slow/#post",
       "headline": "Slow WordPress Slider? How to Check Yours",
       "description": "The four real causes of slider weight in WordPress, and a five-minute method for measuring your own using Chrome DevTools and PageSpeed Insights.",
       "datePublished": "2026-08-20",
       "dateModified": "2026-08-20",
       "inLanguage": "en",
-      "image": "https://devmonowar.github.io/assets/img/og-image.jpg",
-      "mainEntityOfPage": "https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/",
-      "isPartOf": { "@id": "https://devmonowar.github.io/blog/#blog" },
+      "image": "https://devmonowar.com/assets/img/og-image.jpg",
+      "mainEntityOfPage": "https://devmonowar.com/blog/why-wordpress-sliders-are-slow/",
+      "isPartOf": { "@id": "https://devmonowar.com/blog/#blog" },
       "author": {
-        "@id": "https://devmonowar.github.io/#person",
+        "@id": "https://devmonowar.com/#person",
         "@type": "Person",
         "name": "Monowar Hossain",
-        "url": "https://devmonowar.github.io/"
+        "url": "https://devmonowar.com/"
       },
       "publisher": {
-        "@id": "https://devmonowar.github.io/#person"
+        "@id": "https://devmonowar.com/#person"
       }
     },
     {
@@ -64,31 +64,31 @@
         {
           "@type": "Question",
           "name": "Do sliders hurt SEO?",
-"url": "https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/#do-sliders-hurt-seo",
+"url": "https://devmonowar.com/blog/why-wordpress-sliders-are-slow/#do-sliders-hurt-seo",
           "acceptedAnswer": { "@type": "Answer", "text": "Not directly. Google has no rule against sliders. But they affect Core Web Vitals, and those are a ranking signal. A fast slider is fine; a slow one costs you the same as any other slow element on the page." }
         },
         {
           "@type": "Question",
           "name": "Is jQuery really that bad for a WordPress slider?",
-"url": "https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/#is-jquery-really-that-bad",
+"url": "https://devmonowar.com/blog/why-wordpress-sliders-are-slow/#is-jquery-really-that-bad",
           "acceptedAnswer": { "@type": "Answer", "text": "It is not bad, it is usually unnecessary. Around 30 KB gzipped plus parse and execute time, for something a modern slider library does without it. If your theme already loads jQuery, one more consumer costs little extra. The problem is loading it only for the slider." }
         },
         {
           "@type": "Question",
           "name": "How do I know if my slider causes layout shift?",
-"url": "https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/#how-do-i-know-if-my-slider-causes-layout-shift",
+"url": "https://devmonowar.com/blog/why-wordpress-sliders-are-slow/#how-do-i-know-if-my-slider-causes-layout-shift",
           "acceptedAnswer": { "@type": "Answer", "text": "Throttle the connection to Slow 4G in Chrome DevTools and reload while watching the page. If content below the slider jumps down when it appears, that is the shift. PageSpeed Insights also reports it under CLS." }
         },
         {
           "@type": "Question",
           "name": "Should I lazy-load slider images?",
-"url": "https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/#should-i-lazyload-slider-images",
+"url": "https://devmonowar.com/blog/why-wordpress-sliders-are-slow/#should-i-lazyload-slider-images",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes, except the first one. The first slide is usually the Largest Contentful Paint element, and lazy-loading it delays the exact metric Google measures." }
         },
         {
           "@type": "Question",
           "name": "What is a reasonable size for a slide image?",
-"url": "https://devmonowar.github.io/blog/why-wordpress-sliders-are-slow/#what-is-a-reasonable-size-for-a-slide-image",
+"url": "https://devmonowar.com/blog/why-wordpress-sliders-are-slow/#what-is-a-reasonable-size-for-a-slide-image",
           "acceptedAnswer": { "@type": "Answer", "text": "Roughly the width the slider renders at. For a full-width slider, 1600 to 1920 pixels is plenty, saved as WebP. A 3000 pixel original downloads two or three times the data for no visible gain." }
         }
       ]
@@ -96,8 +96,8 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://devmonowar.github.io/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://devmonowar.github.io/blog/" },
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://devmonowar.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://devmonowar.com/blog/" },
         { "@type": "ListItem", "position": 3, "name": "Why WordPress sliders are slow" }
       ]
     }

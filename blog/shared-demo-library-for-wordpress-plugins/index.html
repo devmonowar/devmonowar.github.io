@@ -9,24 +9,24 @@
 
 <title>Shared Demo Library for WordPress Plugins</title>
 <meta name="description" content="Bundling demo content inside a plugin means a new release for every demo. Here is the shared static library I built on GitHub Pages instead.">
-<link rel="canonical" href="https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/">
+<link rel="canonical" href="https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Monowar Hossain">
 <meta property="og:title" content="Shared Demo Library for WordPress Plugins">
 <meta property="og:description" content="One shared static library every plugin fetches from, so new demos ship in minutes instead of days.">
-<meta property="og:url" content="https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/">
+<meta property="og:url" content="https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2026-08-11">
 <meta property="article:author" content="Monowar Hossain">
-<meta property="og:image" content="https://devmonowar.github.io/assets/img/blog/demo-library/og-shared-demo-library-for-wordpress-plugins.jpg">
+<meta property="og:image" content="https://devmonowar.com/assets/img/blog/demo-library/og-shared-demo-library-for-wordpress-plugins.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A Shared Demo Library for Plugins - Monowar Hossain">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Shared Demo Library for WordPress Plugins">
 <meta name="twitter:description" content="One shared static library every plugin fetches from, so new demos ship in minutes instead of days.">
-<meta name="twitter:image" content="https://devmonowar.github.io/assets/img/blog/demo-library/og-shared-demo-library-for-wordpress-plugins.jpg">
+<meta name="twitter:image" content="https://devmonowar.com/assets/img/blog/demo-library/og-shared-demo-library-for-wordpress-plugins.jpg">
 
 <link rel="alternate" type="application/rss+xml" title="Monowar Hossain — WordPress Guides" href="/feed.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -39,23 +39,23 @@
   "@graph": [
         {
       "@type": "BlogPosting",
-      "@id": "https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/#post",
+      "@id": "https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/#post",
       "headline": "Shared Demo Library for WordPress Plugins",
       "description": "A case study on splitting demo content out of the plugin release cycle using a static library on GitHub Pages.",
       "datePublished": "2026-08-11",
       "dateModified": "2026-08-11",
       "inLanguage": "en",
-      "image": "https://devmonowar.github.io/assets/img/og-image.jpg",
-      "mainEntityOfPage": "https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/",
-      "isPartOf": { "@id": "https://devmonowar.github.io/blog/#blog" },
+      "image": "https://devmonowar.com/assets/img/og-image.jpg",
+      "mainEntityOfPage": "https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/",
+      "isPartOf": { "@id": "https://devmonowar.com/blog/#blog" },
       "author": {
-        "@id": "https://devmonowar.github.io/#person",
+        "@id": "https://devmonowar.com/#person",
         "@type": "Person",
         "name": "Monowar Hossain",
-        "url": "https://devmonowar.github.io/"
+        "url": "https://devmonowar.com/"
       },
       "publisher": {
-        "@id": "https://devmonowar.github.io/#person"
+        "@id": "https://devmonowar.com/#person"
       }
     },
     {
@@ -64,19 +64,19 @@
         {
           "@type": "Question",
           "name": "Does the shared demo library slow down the plugins that use it?",
-"url": "https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/#does-this-slow-down-the-plugins-that-use-it",
+"url": "https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/#does-this-slow-down-the-plugins-that-use-it",
           "acceptedAnswer": { "@type": "Answer", "text": "No. It is only contacted when a user actively opens the Demo Library screen or imports a demo, and it is a plain static file request to GitHub Pages, not an API with any processing." }
         },
         {
           "@type": "Question",
           "name": "Is any of my site data sent to this service?",
-"url": "https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/#is-any-of-my-site-data-sent-to-this-service",
+"url": "https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/#is-any-of-my-site-data-sent-to-this-service",
           "acceptedAnswer": { "@type": "Answer", "text": "No. It is a one-way, read-only download of public demo files — JSON and images. Nothing about your site is ever sent to it." }
         },
         {
           "@type": "Question",
           "name": "Can a demo be added without releasing a new plugin version?",
-"url": "https://devmonowar.github.io/blog/shared-demo-library-for-wordpress-plugins/#can-i-add-a-demo-without-releasing-a-new-plugin-version",
+"url": "https://devmonowar.com/blog/shared-demo-library-for-wordpress-plugins/#can-i-add-a-demo-without-releasing-a-new-plugin-version",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes, that is the entire point. New JSON and images are committed to the repository and appear in the plugin's Demo Library once the manifest cache expires, or after a manual refresh." }
         }
       ]
@@ -84,8 +84,8 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://devmonowar.github.io/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://devmonowar.github.io/blog/" },
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://devmonowar.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://devmonowar.com/blog/" },
         { "@type": "ListItem", "position": 3, "name": "Shared demo library case study" }
       ]
     }
@@ -230,7 +230,7 @@
     <h2 id="conclusion">Conclusion</h2>
     <p>Splitting demo content out of the plugin release cycle turned out to be a small architectural decision with an outsized payoff. Three plugins read from the one repository today — thirty demos between them — new demos ship in minutes instead of days, and none of my plugins carry image weight they do not need in their WordPress.org package.</p>
     <p class="card-links">
-      <a href="https://devmonowar.github.io/wp-plugin-demo-library/">Browse the demo gallery</a>
+      <a href="https://devmonowar.com/wp-plugin-demo-library/">Browse the demo gallery</a>
       <a href="https://github.com/devmonowar/wp-plugin-demo-library">Source on GitHub</a>
     </p>
 
